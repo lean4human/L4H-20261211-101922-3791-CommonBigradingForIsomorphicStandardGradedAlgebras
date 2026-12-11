@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-101922-3791-CommonBigradingForIsomorphicStandardGradedAlgebras",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $k$ be any field and let $A=\\bigoplus_{i\\in\\mathbb Z} A_i$ and $B=\\bigoplus_{j\\in\\mathbb Z} B_j$ be locally finite, standard graded unital $k$-algebras. Suppose $A$ and $B$ are isomorphic as $k$-algebras when the gradings are forgotten.\n\nCan one choose a $k$-algebra isomorphism $\\psi:A\\to B$ such that the transported grading $(\\psi(A_i))_{i\\in\\mathbb Z}$ and the given grading $(B_j)_{j\\in\\mathbb Z}$ are the two gradings obtained by grouping the components of one internal $\\mathbb Z^2$-grading $(C_{i,j})_{(i,j)\\in\\mathbb Z^2}$ on $B$?\n\nIn such a bigrading, $B=\\bigoplus_{(i,j)\\in\\mathbb Z^2} C_{i,j}$ as a $k$-vector space, $1_B\\in C_{0,0}$, and $C_{i,j}C_{r,s}\\subseteq C_{i+r,j+s}$ for all $i,j,r,s\\in\\mathbb Z$. Its required component equalities are\n$$\n\\psi(A_i)=\\bigoplus_{j\\in\\mathbb Z} C_{i,j}\\quad(i\\in\\mathbb Z),\\qquad\nB_j=\\bigoplus_{i\\in\\mathbb Z} C_{i,j}\\quad(j\\in\\mathbb Z).\n$$",
+          "title": "Common bigrading for isomorphic standard graded algebras",
+          "value": "The question asks whether an isomorphism of the underlying algebras can be chosen so that the two given gradings admit a common bigrading, even when the degree-zero algebras are not semisimple."
+        },
+        "zh": {
+          "statement": "设 $k$ 为任意域，$A=\\bigoplus_{i\\in\\mathbb Z} A_i$ 和 $B=\\bigoplus_{j\\in\\mathbb Z} B_j$ 是局部有限、标准分次的含幺 $k$-代数。假设忘掉分次后，$A$ 和 $B$ 作为 $k$-代数同构。\n\n能否选取一个 $k$-代数同构 $\\psi:A\\to B$，使传输到 $B$ 的分次 $(\\psi(A_i))_{i\\in\\mathbb Z}$ 与 $B$ 原有的分次 $(B_j)_{j\\in\\mathbb Z}$，分别由 $B$ 上同一个内部 $\\mathbb Z^2$-分次 $(C_{i,j})_{(i,j)\\in\\mathbb Z^2}$ 沿两个坐标合并齐次分量而得到？\n\n在这样的二重分次中，$B=\\bigoplus_{(i,j)\\in\\mathbb Z^2} C_{i,j}$ 是 $k$-向量空间的内部直和，$1_B\\in C_{0,0}$，且对所有 $i,j,r,s\\in\\mathbb Z$ 都有 $C_{i,j}C_{r,s}\\subseteq C_{i+r,j+s}$。所要求的分量等式为\n$$\n\\psi(A_i)=\\bigoplus_{j\\in\\mathbb Z} C_{i,j}\\quad(i\\in\\mathbb Z),\\qquad\nB_j=\\bigoplus_{i\\in\\mathbb Z} C_{i,j}\\quad(j\\in\\mathbb Z).\n$$",
+          "title": "同构的标准分次代数能否具有共同二重分次",
+          "value": "此问要求在底层代数同构的条件下选取一个同构，使两套给定分次具有共同的二重分次。零次代数可以不是半单的。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Darius Dramburg"
+        ],
+        "locator": "Section Six, Question Six dot Six, printed and PDF page eleven.",
+        "path": "README.md",
+        "prior_credit": "Darius Dramburg posed this question in the first arXiv version of Isomorphisms of graded semiconnected algebras.",
+        "revision": "4c86b7e92adcb8dd263a596aebeb98f8c5e80471",
+        "sha256": "0f000b6b9ad40565dfa474f0a5c6ca27c7f8d7bf7fb31303a76a8c10a6449ad3"
+      },
+      "state": "preparing",
+      "target_digest": "ad9a8d21cd41458a4d739ab16802f73612caef435c93e66f2dc4057ca61d85cd"
+    }
+  }
 }
