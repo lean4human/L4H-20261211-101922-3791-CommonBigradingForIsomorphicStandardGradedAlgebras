@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The indices run through all integers, including degree zero. The later hypotheses handle negative degrees for each grading.",
+      "clause": "field-and-two-graded-algebras",
+      "conclusion": "The shared base field and the chosen gradings are the data to which the subsequent implication and existential conclusion apply.",
+      "definitions": "The source direct sums are internal. The two families of submodules and their graded algebra instances supply the corresponding decompositions.",
+      "dependencies": "The source field and index convention precedes Definition One dot One. Mathlib supplies the algebra and graded algebra structures.",
+      "hypotheses": "The ambient structures are unital associative algebras. The two rings and their grading instances allow either algebra to be noncommutative.",
+      "nonvacuity": "Over any field the polynomial algebra in one variable, with its degree grading, supplies a nontrivial admissible graded algebra.",
+      "quantifiers": "The assertion ranges over every field, two algebras over that same field, and any two chosen integer gradings.",
+      "scope_and_credit": "Dramburg sets the common base field and integer grading conventions on page one and uses them again in Question Six dot Six.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Degree zero remains part of the generating data, and the degree-one component is allowed to be zero if degree zero already generates.",
+      "clause": "standardness-and-nonnegative-degrees",
+      "conclusion": "The nonnegative condition does not narrow the standard graded class, since products of generators from degrees zero and one have nonnegative degree.",
+      "definitions": "Generation by the union of the degree-zero and degree-one subspaces is expressed by their algebraic span as a subalgebra being the whole algebra.",
+      "dependencies": "Definition One dot One gives the generators and Remark Two dot One explicitly states nonnegativity. Lean uses algebra adjoin and the bottom submodule.",
+      "hypotheses": "Both generation hypotheses reproduce the standard graded condition. A zero submodule in every negative degree spells out its consequence.",
+      "nonvacuity": "Polynomial algebras with their usual gradings satisfy both generation and nonnegativity. The degree-zero concentrated grading is also allowed.",
+      "quantifiers": "Negativity is tested separately at each integer degree in each algebra. Each algebra has its own generation condition.",
+      "scope_and_credit": "Dramburg lists semiconnectedness separately. Question Six dot Six assumes standardness while allowing nonsemisimple degree-zero algebras.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The degree-zero spaces must be finite-dimensional. Each negative component is the zero subspace and satisfies the finiteness premise.",
+      "clause": "local-finiteness-of-both-gradings",
+      "conclusion": "The common-bigrading question is conditional on local finiteness for both gradings, exactly as in the opening sentence of the original question.",
+      "definitions": "For a vector space over the shared field, finite generation as a module is equivalent to finite dimension over that field.",
+      "dependencies": "This uses part three of Definition One dot One and the Mathlib module finiteness predicate on the submodule itself.",
+      "hypotheses": "Each component has its own finite dimension. Neither ambient algebra is required to be finite-dimensional.",
+      "nonvacuity": "The standard grading of the one-variable polynomial algebra has a one-dimensional component in every nonnegative degree and a zero component otherwise.",
+      "quantifiers": "The finiteness premise is imposed on every integer degree of each of the two given gradings.",
+      "scope_and_credit": "The affine-surface construction credited to Isac Hedén in Example Six dot Seven has infinite-dimensional degree-zero components and lies outside this hypothesis.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When the two underlying algebras coincide, their identity witnesses the premise. Even then the conclusion may choose a different automorphism.",
+      "clause": "ungraded-isomorphism-and-choice-of-transport",
+      "conclusion": "The question asks for one forward isomorphism from the first algebra to the second with the required compatibility.",
+      "definitions": "The algebra equivalence is unital, fixes the scalar map, and has no grading-preservation constraint. Its linear map transports subspaces from the first algebra to the second.",
+      "dependencies": "The wording of Question Six dot Six distinguishes the given existence of an isomorphism and the choice of a transport isomorphism. Lean uses algebra equivalences for both.",
+      "hypotheses": "The nonempty type of algebra equivalences is an implication premise without a specified graded isomorphism or an assigned transport map.",
+      "nonvacuity": "Two copies of the same polynomial algebra furnish a premise with an actual algebra isomorphism, including the case of equal gradings.",
+      "quantifiers": "The premise is the existence of an underlying algebra isomorphism. The conclusion may choose a new isomorphism for each admissible pair of gradings.",
+      "scope_and_credit": "This existential choice is part of Dramburg’s own question. The preceding Gabriel quiver question supplies context without an additional premise.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unit occupies the component with both coordinates zero. Vanishing components, including those forced by negative degrees in either coordinate, remain allowed.",
+      "clause": "internal-product-grading",
+      "conclusion": "The sought structure makes the second algebra an internal direct sum of all the chosen components with multiplication adding the two coordinates.",
+      "definitions": "The graded algebra instance supplies an internal decomposition as an algebra grading, the unit in degree zero in both coordinates, and homogeneous multiplication.",
+      "dependencies": "Mathlib supplies the product additive structure on integer pairs and the graded algebra instance giving internal direct sum and the two algebra laws.",
+      "hypotheses": "The bigrading is a witness under the same hypotheses as the chosen transport isomorphism. Both marginal conditions must use this family.",
+      "nonvacuity": "When the two gradings coincide, placing their components on the diagonal gives an example of an internal grading with the requested unit and product laws.",
+      "quantifiers": "One family of submodules indexed by integer pairs is chosen on the second algebra, and the product condition applies to every pair of degrees.",
+      "scope_and_credit": "Question Six dot Six asks for an integer bigrading, and Example Six dot Seven uses this interpretation to decompose one grading component by the other grading.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a negative first degree the image of the component is zero, forcing every bigrading submodule in that row to be zero.",
+      "clause": "first-coordinate-marginal",
+      "conclusion": "For a fixed first degree the total submodule is the linear image of the component of that degree in the first algebra.",
+      "definitions": "The supremum of the submodules is their algebraic sum, and the internal bigrading ensures the subsum is direct.",
+      "dependencies": "The submodule image uses the linear map of the algebra equivalence. Directness follows from the internal decomposition exhibited by the bigrading.",
+      "hypotheses": "The transported component comes from the first algebra through the witness isomorphism chosen in the conclusion.",
+      "nonvacuity": "For two identical gradings and the identity isomorphism, the diagonal component alone supplies the whole marginal of each first degree.",
+      "quantifiers": "For every integer first coordinate, the sum ranges over every integer second coordinate of the same chosen bigrading.",
+      "scope_and_credit": "This is the transported grading referred to in Dramburg’s Question Six dot Six, using the first coordinate to retain its original indices.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a negative second degree the original component is zero, forcing every bigrading submodule in that column to be zero.",
+      "clause": "second-coordinate-marginal",
+      "conclusion": "For a fixed second degree the total submodule is the originally specified component of that degree in the second algebra.",
+      "definitions": "The supremum represents an algebraic sum of submodules. The components are independent because they belong to a single internal bigrading.",
+      "dependencies": "The second marginal uses Mathlib’s submodule supremum and the same graded algebra witness as the first marginal.",
+      "hypotheses": "The second grading is the original grading of the target algebra. It is present in the statement before the transport is chosen.",
+      "nonvacuity": "For two identical gradings the diagonal decomposition recovers the original second marginal for each degree, including zero.",
+      "quantifiers": "For every integer second coordinate, the sum ranges over every integer first coordinate of the same chosen bigrading.",
+      "scope_and_credit": "This is the given second grading in Dramburg’s Question Six dot Six. Together the two equalities specify that the gradings come from a single refinement.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "984e5d3510bd24156b926ad344a55ec2ce0ea3990f9f6f37d2a2849162173daf",
+  "repository": "lean4human/L4H-20261211-101922-3791-CommonBigradingForIsomorphicStandardGradedAlgebras",
+  "reviewer_operation": "site-review-yumWCpn_UegQgqfM0Hejs8jdKrotNphRGL2pKXcfK7c",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The seven anchored clauses cover Dramburg’s entire Question Six dot Six together with the common field and integer grading convention, both hypotheses from Definition One dot One and their nonnegativity consequence from Remark Two dot One. They record the underlying isomorphism premise, existential choice of transport, the internal product grading and both marginals. In an internal bigrading the components for a fixed coordinate form an independent subfamily, so grouping uses internal direct sums, as in the paper’s use of the notion in Example Six dot Seven. The supplied fixed Trureturing refutation concerns Question Six dot One on split ideals. The present target concerns two gradings and retains local finiteness, which the printed affine-surface example lacks.",
+  "source_digest": "0f000b6b9ad40565dfa474f0a5c6ca27c7f8d7bf7fb31303a76a8c10a6449ad3",
+  "target_id": "proposition"
+}
