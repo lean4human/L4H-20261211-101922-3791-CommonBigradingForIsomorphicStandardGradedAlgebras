@@ -24,6 +24,30 @@
           "value": "此问要求在底层代数同构的条件下选取一个同构，使两套给定分次具有共同的二重分次。零次代数可以不是半单的。"
         }
       },
+      "review": {
+        "boundary_cases": "Local finiteness includes degree zero. Standard generation forces all negative components to vanish, so either negative coordinate forces a zero bigrading component by the marginal equalities.",
+        "correspondence": {
+          "conclusion": "There exists a choice of forward algebra isomorphism and one internal bigrading on the target whose first marginal is the transported grading and whose second marginal is the given target grading.",
+          "correspondence": "Each marginal supremum is the sum of the indicated submodules, which is direct by the internal bigrading. Regrouping the pair-indexed components therefore recovers exactly the two decompositions in the question.",
+          "definitions": "Definition One dot One specifies standard grading and local finiteness. Remark Two dot One gives nonnegativity. An internal grading decomposes the algebra, places the unit in degree zero and respects multiplication.",
+          "hypotheses": "Both unital associative algebras are over the same arbitrary field, and each has a locally finite standard integer grading. Their underlying algebras are isomorphic.",
+          "reviewer": "site-review-yumWCpn_UegQgqfM0Hejs8jdKrotNphRGL2pKXcfK7c",
+          "scope": "The source and target use the full locally finite standard class over an arbitrary field. Theorem One dot Two handles a semiconnected special case, and Question Six dot Five about Gabriel quivers motivates the question.",
+          "source_statement": "Question Six dot Six on printed page eleven asks whether some isomorphism of the underlying algebras transports the first of two locally finite standard gradings to a grading admitting a common integer bigrading with the second."
+        },
+        "dependencies": "The Lean statement imports Mathlib and uses its algebra equivalences, graded algebra instances, module finiteness, algebra generation and complete lattice of submodules.",
+        "domains": "The field is shared by both scalar actions. The ambient rings may be noncommutative and the degree-zero components may be nonsemisimple.",
+        "evidence": {
+          "audit_sha256": "afcec5c2e85e0c859313af5865804431cb3e24dee83739671c363e31bf3cc332",
+          "owner_pull_request": 1,
+          "proposal_sha256": "984e5d3510bd24156b926ad344a55ec2ce0ea3990f9f6f37d2a2849162173daf"
+        },
+        "nonvacuity": "For any field the polynomial algebra in one variable with the degree grading satisfies the input conditions. A pair of identical such gradings has an identity isomorphism and admits the diagonal grading.",
+        "preparer": "site-publication-4c86b7e92adcb8dd263a596aebeb98f8c5e80471",
+        "reviewer": "site-review-yumWCpn_UegQgqfM0Hejs8jdKrotNphRGL2pKXcfK7c",
+        "source_sha256": "0f000b6b9ad40565dfa474f0a5c6ca27c7f8d7bf7fb31303a76a8c10a6449ad3",
+        "target_digest": "ad9a8d21cd41458a4d739ab16802f73612caef435c93e66f2dc4057ca61d85cd"
+      },
       "source": {
         "authors": [
           "Darius Dramburg"
@@ -34,7 +58,7 @@
         "revision": "4c86b7e92adcb8dd263a596aebeb98f8c5e80471",
         "sha256": "0f000b6b9ad40565dfa474f0a5c6ca27c7f8d7bf7fb31303a76a8c10a6449ad3"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ad9a8d21cd41458a4d739ab16802f73612caef435c93e66f2dc4057ca61d85cd"
     }
   }
